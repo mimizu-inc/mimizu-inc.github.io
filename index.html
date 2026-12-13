@@ -169,7 +169,7 @@
   .news{background:var(--white)}
   .news-list{border-top:1px solid var(--line);list-style:none}
   .news-item{border-bottom:1px solid var(--line)}
-  .news-item a{
+  .news-item a,.news-row{
     display:grid;grid-template-columns:120px 110px 1fr 24px;align-items:center;gap:22px;
     padding:22px 4px;transition:.2s;
   }
@@ -190,7 +190,7 @@
   .news-photos img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
   .news-photos a:hover img{transform:scale(1.04)}
   @media(max-width:820px){
-    .news-item a{grid-template-columns:1fr;gap:8px;padding:20px 4px}
+    .news-item a,.news-row{grid-template-columns:1fr;gap:8px;padding:20px 4px}
     .news-arrow{display:none}
     .news-photos{grid-template-columns:1fr 1fr;padding:0 4px 20px}
     .news-item .news-photos a{padding:0}
@@ -370,10 +370,17 @@
       </div>
       <ul class="news-list reveal">
         <li class="news-item">
-          <a href="https://www.kyoto-np.co.jp/articles/biz/1828406" target="_blank" rel="noopener">
+          <div class="news-row">
+            <time datetime="2026-12-05">2026.12.05</time>
+            <span class="news-tag">登壇</span>
+            <span class="news-title">取締役 浜渦 愛佳が、「アントレプレナーシップ入門」の授業（2026年12月5日開催）に登壇しました。</span>
+          </div>
+        </li>
+        <li class="news-item">
+          <a href="https://www.nikkinonline.com/article/441906" target="_blank" rel="noopener">
             <time datetime="2026-11-18">2026.11.18</time>
             <span class="news-tag">イベント登壇</span>
-            <span class="news-title">代表取締役 遠藤 颯が、京都中央信用金庫・関西イノベーションセンター（MUIC Kansai）・株式会社リバネスによる学生向けアントレプレナー育成プログラム「IDEA BANK Entre-Cross Program」成果発表会（2026年11月20日開催）にて講演します。本件は京都中央信用金庫のプレスリリースとして「京都新聞 ON BUSINESS」に掲載されました。</span>
+            <span class="news-title">代表取締役 遠藤 颯が、京都中央信用金庫・関西イノベーションセンター（MUIC Kansai）・株式会社リバネスによる学生向けアントレプレナー育成プログラム「IDEA BANK Entre-Cross Program」成果発表会（2026年11月20日開催）にて講演します。成果発表会の様子は「ニッキンONLINE」に掲載されました。</span>
             <span class="news-arrow">→</span>
           </a>
         </li>
