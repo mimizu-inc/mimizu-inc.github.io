@@ -265,6 +265,12 @@
   .crow dd .sub{color:var(--muted);font-size:.86rem}
   .badge{display:inline-block;font-family:"Archivo";font-size:.7rem;letter-spacing:.12em;color:var(--steel);border:1px solid var(--line);border-radius:2px;padding:2px 8px;margin-left:6px}
 
+  /* ---------- CONTACT ---------- */
+  .contact{background:var(--white)}
+  .gform{display:block;width:100%;max-width:760px;height:1120px;border:1px solid var(--line);border-radius:4px}
+  .gform-alt{margin-top:16px;font-size:.9rem;color:var(--muted)}
+  .gform-alt a{color:var(--navy);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+
   /* ---------- FOOTER ---------- */
   footer{background:var(--navy-darker);color:#B9CCDF;padding:64px 0 30px}
   .foot-grid{display:flex;justify-content:space-between;align-items:flex-start;gap:40px;flex-wrap:wrap;margin-bottom:40px}
@@ -299,7 +305,7 @@
     .aud-grid{grid-template-columns:1fr}
     .nav ul{position:fixed;top:72px;left:0;right:0;background:#fff;flex-direction:column;gap:0;
       border-bottom:1px solid var(--line);max-height:0;overflow:hidden;transition:max-height .3s ease}
-    .nav ul.open{max-height:400px}
+    .nav ul.open{max-height:480px}
     .nav ul li{width:100%;border-top:1px solid var(--line)}
     .nav ul a{display:block;padding:16px 28px}
     .nav ul a::after{display:none}
@@ -329,6 +335,7 @@
       <li><a href="#tech">技術</a></li>
       <li><a href="#roadmap">これから</a></li>
       <li><a href="#company">会社概要</a></li>
+      <li><a href="#contact">お問い合わせ</a></li>
       <li class="lang"><a href="en/" lang="en" hreflang="en">EN</a></li>
     </ul>
     <button class="menu-btn" id="menuBtn" aria-label="メニュー"><span></span><span></span><span></span></button>
@@ -593,6 +600,19 @@
     </div>
   </section>
 
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Contact</span>
+        <h2>お問い合わせ</h2>
+        <p>協業・共同研究、取材、講演のご依頼など、お気軽にお問い合わせください。</p>
+      </div>
+      <iframe class="gform" src="https://docs.google.com/forms/d/e/1FAIpQLSepJmDXaFw3orzlhqccUosKDqb1GAa7DkQndj5s1ublSHvFOA/viewform?embedded=true&amp;hl=ja" title="お問い合わせフォーム" loading="lazy"></iframe>
+      <p class="gform-alt">フォームが表示されない場合は、<a href="https://docs.google.com/forms/d/e/1FAIpQLSepJmDXaFw3orzlhqccUosKDqb1GAa7DkQndj5s1ublSHvFOA/viewform?hl=ja" target="_blank" rel="noopener">こちらのページ</a>からお問い合わせください。</p>
+    </div>
+  </section>
+
 </main>
 
 <footer>
@@ -618,6 +638,7 @@
         <a href="#field">記録</a>
         <a href="#roadmap">これから</a>
         <a href="#company">会社概要</a>
+        <a href="#contact">お問い合わせ</a>
       </nav>
     </div>
     <div class="copy">

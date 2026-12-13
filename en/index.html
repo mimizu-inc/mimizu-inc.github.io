@@ -265,6 +265,12 @@
   .crow dd .sub{color:var(--muted);font-size:.86rem}
   .badge{display:inline-block;font-family:"Archivo";font-size:.7rem;letter-spacing:.12em;color:var(--steel);border:1px solid var(--line);border-radius:2px;padding:2px 8px;margin-left:6px}
 
+  /* ---------- CONTACT ---------- */
+  .contact{background:var(--white)}
+  .gform{display:block;width:100%;max-width:760px;height:1120px;border:1px solid var(--line);border-radius:4px}
+  .gform-alt{margin-top:16px;font-size:.9rem;color:var(--muted)}
+  .gform-alt a{color:var(--navy);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+
   /* ---------- FOOTER ---------- */
   footer{background:var(--navy-darker);color:#B9CCDF;padding:64px 0 30px}
   .foot-grid{display:flex;justify-content:space-between;align-items:flex-start;gap:40px;flex-wrap:wrap;margin-bottom:40px}
@@ -299,7 +305,7 @@
     .aud-grid{grid-template-columns:1fr}
     .nav ul{position:fixed;top:72px;left:0;right:0;background:#fff;flex-direction:column;gap:0;
       border-bottom:1px solid var(--line);max-height:0;overflow:hidden;transition:max-height .3s ease}
-    .nav ul.open{max-height:400px}
+    .nav ul.open{max-height:480px}
     .nav ul li{width:100%;border-top:1px solid var(--line)}
     .nav ul a{display:block;padding:16px 28px}
     .nav ul a::after{display:none}
@@ -329,6 +335,7 @@
       <li><a href="#tech">Technology</a></li>
       <li><a href="#roadmap">Roadmap</a></li>
       <li><a href="#company">Company</a></li>
+      <li><a href="#contact">Contact</a></li>
       <li class="lang"><a href="../" lang="ja" hreflang="ja">JA</a></li>
     </ul>
     <button class="menu-btn" id="menuBtn" aria-label="Menu"><span></span><span></span><span></span></button>
@@ -593,6 +600,19 @@
     </div>
   </section>
 
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Contact</span>
+        <h2>Contact us</h2>
+        <p>Please get in touch about partnerships, joint research, media coverage, or speaking requests.</p>
+      </div>
+      <iframe class="gform" src="https://docs.google.com/forms/d/e/1FAIpQLSepJmDXaFw3orzlhqccUosKDqb1GAa7DkQndj5s1ublSHvFOA/viewform?embedded=true&amp;hl=en" title="Contact form" loading="lazy"></iframe>
+      <p class="gform-alt">If the form does not appear, please <a href="https://docs.google.com/forms/d/e/1FAIpQLSepJmDXaFw3orzlhqccUosKDqb1GAa7DkQndj5s1ublSHvFOA/viewform?hl=en" target="_blank" rel="noopener">open it in a new page</a>.</p>
+    </div>
+  </section>
+
 </main>
 
 <footer>
@@ -618,6 +638,7 @@
         <a href="#field">Field notes</a>
         <a href="#roadmap">Roadmap</a>
         <a href="#company">Company</a>
+        <a href="#contact">Contact</a>
       </nav>
     </div>
     <div class="copy">
